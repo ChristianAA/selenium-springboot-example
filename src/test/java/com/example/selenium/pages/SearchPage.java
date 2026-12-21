@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class SearchPage implements BasePage {
 
-    @FindBy(how = How.CSS, using = "#searchbox_input")
+    @FindBy(how = How.CSS, using = "textarea[name='q']")
     private WebElement searchInput;
 
     public void inputSearch(String search){
